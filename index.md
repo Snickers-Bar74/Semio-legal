@@ -12,4 +12,4 @@ Semio helps you learn JavaScript through lessons, practice and an on-device play
 - [Support](support/)
 - [Terms of use — pre-launch draft](terms/)
 
-Privacy questions: [jonathan@nullmening.org](mailto:jonathan@nullmening.org).
+Privacy questions: [help@sidebit.eu](mailto:help@sidebit.eu).

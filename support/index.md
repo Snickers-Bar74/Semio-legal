@@ -5,7 +5,7 @@ title: Semio support
 
 # Semio support
 
-Email [jonathan@nullmening.org](mailto:jonathan@nullmening.org?subject=Semio%20support)
+Email [help@sidebit.eu](mailto:help@sidebit.eu?subject=Semio%20support)
 with the subject **Semio support**. Include your app version, Android version,
 phone model, lesson or exercise, and what happened. For a lesson error, describe
 the expected answer and what Semio accepted or rejected. Do not send private
