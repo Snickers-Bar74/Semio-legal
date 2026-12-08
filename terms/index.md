@@ -11,7 +11,7 @@ effective date and must be reviewed before launch.**
 ## Operator and learning service
 
 Semio is operated by Jonathan Berentsen in Norway. Contact
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org). Semio provides
+[help@sidebit.no](mailto:help@sidebit.no). Semio provides
 JavaScript lessons, practice, exercises and an on-device playground.
 
 Semio is a learning aid. It does not promise a qualification, employment or a

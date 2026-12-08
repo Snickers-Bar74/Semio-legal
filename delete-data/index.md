@@ -25,7 +25,7 @@ does not recall counts already delivered or turn off the separate crash reports.
 The privacy policy describes what those reports contain and their retention.
 
 For a privacy or deletion request, email
-[jonathan@nullmening.org](mailto:jonathan@nullmening.org?subject=Semio%20data%20deletion)
+[help@sidebit.no](mailto:help@sidebit.no?subject=Semio%20data%20deletion)
 with the subject **Semio data deletion**. Say which data concerns you and the
 approximate date and app version if known. Do not send private code, tokens or
 passwords. Usage counts have no persistent account identifier, so we may be

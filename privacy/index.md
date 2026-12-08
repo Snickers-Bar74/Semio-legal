@@ -5,7 +5,7 @@ title: Semio privacy policy
 
 # Semio Privacy Policy
 
-_Release draft for review, 2026-11-05. Contact: jonathan@nullmening.org._
+_Release draft for review, 2026-11-05. Contact: help@sidebit.no._
 
 Semio is an independent app. It is not affiliated with or endorsed by Duolingo, Scrimba or Oracle.
 "JavaScript" is used only to describe the programming language.
@@ -73,4 +73,4 @@ and data description apply to all learners.
 Changes will be posted here with a new date.
 
 ## Operator
-Jonathan Berentsen operates this app from Norway. For privacy questions, contact jonathan@nullmening.org.
+Jonathan Berentsen operates this app from Norway. For privacy questions, contact help@sidebit.no.
